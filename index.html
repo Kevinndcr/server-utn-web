@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Server UTN — La Era de los Dragones</title>
+  <meta name="description" content="El launcher del Server UTN: un clic y entras al modpack con dragones, castillos y 147 mods. Para Windows.">
+  <meta property="og:title" content="Server UTN — La Era de los Dragones">
+  <meta property="og:description" content="Descarga el launcher y entra al server con un clic.">
+  <meta property="og:image" content="assets/trailer.jpg">
+  <link rel="icon" href="assets/cast/SneakClaw_cara.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===================== portada ===================== -->
+  <header class="hero">
+    <video class="hero-bg" src="assets/fondo.mp4" poster="assets/fondo.jpg" autoplay muted loop playsinline></video>
+    <div class="hero-shade"></div>
+    <nav class="top">
+      <a class="brand" href="#"><img src="assets/logo.png" alt=""><span>Server UTN</span></a>
+      <div class="links">
+        <a href="#trailer">Tráiler</a><a href="#mods">Mods</a><a href="#instalar">Instalar</a><a href="#server">Server</a>
+      </div>
+    </nav>
+    <div class="hero-in">
+      <h1><img src="assets/logo.png" alt="Server UTN"></h1>
+      <p class="season">La Era de los Dragones <span>· 2026</span></p>
+      <p class="lead">Dragones, castillos y más de 140 mods. Un launcher que lo instala todo solo: le das a <b>Jugar</b> y entras.</p>
+      <div class="cta">
+        <a class="btn-gold" id="download" href="#instalar" data-href="">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v3h16v-3"/></svg>
+          <span>Descargar para Windows</span>
+        </a>
+        <a class="btn-ghost" href="#trailer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <span>Ver tráiler</span>
+        </a>
+      </div>
+      <p class="meta">Windows 10 / 11 · Instalador <span id="dlSize">.zip</span> · NeoForge 1.21.1</p>
+      <div class="status" id="status">
+        <i class="dot wait"></i><span id="stTxt">Consultando el server…</span>
+      </div>
+    </div>
+    <a class="scroll" href="#trailer" aria-label="Bajar"><span></span></a>
+  </header>
+
+  <main>
+    <!-- ===================== tráiler ===================== -->
+    <section id="trailer" class="wrap reveal">
+      <p class="kicker">La intro del juego</p>
+      <h2>Así empieza cada partida</h2>
+      <p class="intro">Al abrir Minecraft te recibe esta cinemática grabada dentro del propio modpack, con shaders, y después el menú del server. La escena de los tres pasa una sola vez: cuando despiertas, el castillo ya es tuyo.</p>
+      <div class="frame video">
+        <video src="assets/trailer.mp4" poster="assets/trailer.jpg" controls preload="none" playsinline></video>
+      </div>
+    </section>
+
+    <!-- ===================== galería ===================== -->
+    <section class="wrap reveal">
+      <p class="kicker">Del launcher al castillo</p>
+      <h2>Todo listo en un clic</h2>
+      <div class="gallery">
+        <figure class="g-big"><img src="assets/launcher.jpg" alt="El launcher del Server UTN" loading="lazy"><figcaption><b>El launcher</b> Descarga los mods, abre el juego y te avisa si el server está en línea.</figcaption></figure>
+        <figure class="g-big"><img src="assets/menu.jpg" alt="Menú del juego" loading="lazy"><figcaption><b>El menú del juego</b> Con su propia música y un botón directo para entrar al server.</figcaption></figure>
+        <figure><img src="assets/escena_1.jpg" alt="" loading="lazy"></figure>
+        <figure><img src="assets/escena_2.jpg" alt="" loading="lazy"></figure>
+        <figure><img src="assets/escena_3.jpg" alt="" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- ===================== reparto ===================== -->
+    <section class="wrap reveal cast-sec">
+      <p class="kicker">El reparto</p>
+      <h2>Los de siempre</h2>
+      <div class="cast">
+        <figure><img src="assets/cast/BlopixVS.png" alt="BlopixVS"><figcaption>BlopixVS</figcaption></figure>
+        <figure class="lead-c"><img src="assets/cast/SneakClaw.png" alt="SneakClaw"><figcaption>SneakClaw</figcaption></figure>
+        <figure><img src="assets/cast/itsPilotKito.png" alt="itsPilotKito"><figcaption>itsPilotKito</figcaption></figure>
+      </div>
+      <div class="cast-ground"></div>
+    </section>
+
+    <!-- ===================== mods ===================== -->
+    <section id="mods" class="wrap reveal">
+      <p class="kicker">Más de 140 mods</p>
+      <h2>Lo que vas a encontrar</h2>
+      <p class="intro">Una selección de lo más grande del modpack. Todo se descarga y se actualiza solo desde el launcher: no tienes que instalar nada a mano.</p>
+      <div class="mods" id="modGrid"></div>
+      <div class="ours">
+        <article>
+          <img src="assets/mods/ruinedmode.png" alt="">
+          <div><h3>Ruined Mode <em>hecho para el server</em></h3>
+          <p>De vez en cuando, al azar, todo el server ve a los aldeanos y las vacas como en RuinedMC. Sin avisar. Dura un rato y vuelve a la normalidad.</p></div>
+        </article>
+        <article>
+          <img src="assets/logo.png" alt="" class="wide">
+          <div><h3>UTN Menu <em>hecho para el server</em></h3>
+          <p>La intro de cine, el menú animado con el castillo, la escena de los tres y el botón «Entrar al Server UTN».</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== instalar ===================== -->
+    <section id="instalar" class="wrap reveal">
+      <p class="kicker">Instalación</p>
+      <h2>Cinco pasos y a jugar</h2>
+      <ol class="steps">
+        <li><b>Descarga</b> el <code>.zip</code> y descomprímelo (clic derecho → «Extraer todo»).
+          <a class="btn-gold sm" id="download2" href="#" data-href=""><span>Descargar</span></a></li>
+        <li><b>Abre <code>Server-UTN-Setup.exe</code></b>. Windows va a decir «Windows protegió tu PC»: dale a <b>Más información → Ejecutar de todas formas</b>.
+          <span class="note">Sale porque el instalador no está firmado (eso cuesta dinero), no porque tenga virus.</span></li>
+        <li><b>Abre «Server UTN»</b> desde el escritorio y dale a <b>Jugar</b>.</li>
+        <li><b>Solo la primera vez:</b> inicia sesión con tu cuenta de Microsoft en la ventana que aparece, y espera la descarga (unos 2 GB).</li>
+        <li><b>Listo.</b> En el menú, <b>Entrar al Server UTN</b>. Las próximas veces el launcher solo baja lo que cambie.</li>
+      </ol>
+      <div class="req">
+        <div><h3>Necesitas</h3><ul>
+          <li>Minecraft <b>Java Edition</b> comprado en tu cuenta de Microsoft</li>
+          <li>Windows 10 u 11 (64 bits)</li>
+          <li><b>8 GB de RAM</b> o más (16 GB recomendado)</li>
+          <li>Unos 6 GB libres en el disco e internet</li></ul></div>
+        <div><h3>No necesitas</h3><ul>
+          <li>CurseForge, Java ni instalar mods a mano</li>
+          <li>Configurar nada: tus ajustes de gráficos, teclas y shaders vienen listos</li>
+          <li>Reinstalar: las actualizaciones llegan solas al darle Jugar</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ===================== server ===================== -->
+    <section id="server" class="wrap reveal">
+      <p class="kicker">El server</p>
+      <h2>Dónde nos vemos</h2>
+      <div class="srv">
+        <div class="srv-card">
+          <p class="k">Dirección</p>
+          <button class="ip" id="copyIp" title="Copiar"><span id="ip">massive-jade-bandicoot.shockbyte.gg:26382</span><svg viewBox="0 0 24 24"><path d="M9 9h10v10H9zM5 15V5h10"/></svg></button>
+          <p class="s" id="copied">El launcher ya la trae: no hace falta copiarla.</p>
+          <p class="k">Estado</p>
+          <p class="v" id="srvState"><i class="dot wait"></i><span>Consultando…</span></p>
+          <p class="heads" id="heads"></p>
+        </div>
+        <ul class="srv-list">
+          <li><b>Chat de voz</b> con Simple Voice Chat: mantén <kbd>V</kbd> para hablar.</li>
+          <li><b>Mundo pregenerado</b> de 10 000 × 10 000 bloques con Tectonic: sin lag al explorar.</li>
+          <li><b>PvP que se enciende y se apaga</b> en el momento, según lo que estemos jugando.</li>
+          <li><b>Revivir</b> en vez de morir de una: un compañero te puede levantar.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo.png" alt="" class="f-logo">
+    <p>Server UTN · hecho entre amigos.</p>
+    <p class="small">Música: «Now We Ride» de Alexander Nakarada (CC BY 4.0) · «At the Edge of Silence» de Vindsvept (CC BY 3.0). Logos de los mods de sus autores.
+    No es un producto oficial de Minecraft ni está aprobado o asociado con Mojang o Microsoft.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
