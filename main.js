@@ -1,7 +1,7 @@
 // Server UTN — la web de descarga
 const SERVER = 'massive-jade-bandicoot.shockbyte.gg:26382';
-// el .zip con el instalador (se rellena al publicar; mientras tanto el botón lleva a «Instalar»)
-const DOWNLOAD = { url: '', size: '' };
+// el .zip con el instalador: el último Release del repositorio (al subir uno nuevo, el enlace no cambia)
+const DOWNLOAD = { url: 'https://github.com/Kevinndcr/server-utn-web/releases/latest/download/Server-UTN-Setup.zip', size: '119 MB' };
 
 // ---------- descarga ----------
 for (const id of ['download', 'download2']) {
